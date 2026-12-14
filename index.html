@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 검색엔진 수집 차단: 내부용 공용 포털 -->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="해외교회 통합관리 포털 (내부용)">
+<title>해외교회 통합관리 포털</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238AEAF8'/%3E%3Cpath d='M16 7v18M9.5 13.5h13' stroke='%230E7490' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ══════════════════ 아이콘 심볼 ══════════════════ -->
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+  <symbol fill="none" id="i-cross" viewBox="0 0 24 24"><path d="M12 3.5v17M6 10h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.6" stroke="currentColor" stroke-width="1.7"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor"/></symbol>
+  <symbol fill="none" id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.4" stroke="currentColor" stroke-width="1.7"/><path d="m4.5 7 7.5 5.5L19.5 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-eye" viewBox="0 0 24 24"><path d="M2.8 12S6.6 5.8 12 5.8 21.2 12 21.2 12 17.4 18.2 12 18.2 2.8 12 2.8 12Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.7" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol fill="none" id="i-eye-off" viewBox="0 0 24 24"><path d="M4 4l16 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M9.5 6.3A9.9 9.9 0 0 1 12 6c5.4 0 9.2 6 9.2 6a17 17 0 0 1-3.1 3.6M6.2 8.4A17 17 0 0 0 2.8 12S6.6 18 12 18a9.6 9.6 0 0 0 3.4-.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.6" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 9.6h17M8 3.2v3.4M16 3.2v3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-chev-down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol fill="none" id="i-chev-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol fill="none" id="i-chev-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol fill="none" id="i-upload" viewBox="0 0 24 24"><path d="M12 16.5V4.8M7.2 9.4 12 4.6l4.8 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 15.2v2.6a2.4 2.4 0 0 0 2.4 2.4h10.2a2.4 2.4 0 0 0 2.4-2.4v-2.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-pencil" viewBox="0 0 24 24"><path d="M4.5 19.5h3.2l10-10a2.3 2.3 0 0 0-3.2-3.2l-10 10v3.2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m13.2 7.6 3.2 3.2" stroke="currentColor" stroke-width="1.7"/></symbol>
+  <symbol fill="none" id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-zoom" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.2" stroke="currentColor" stroke-width="1.7"/><path d="m15.3 15.3 4.4 4.4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M8.1 10.6h5M10.6 8.1v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-logout" viewBox="0 0 24 24"><path d="M14.5 4.5h3.2a2.3 2.3 0 0 1 2.3 2.3v10.4a2.3 2.3 0 0 1-2.3 2.3h-3.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M10 8.2 6.2 12l3.8 3.8M6.6 12H15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol fill="none" id="i-users" viewBox="0 0 24 24"><circle cx="9.5" cy="8.5" r="3.3" stroke="currentColor" stroke-width="1.6"/><path d="M3.6 19c.6-3.2 3-4.9 5.9-4.9s5.3 1.7 5.9 4.9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M16.3 6a3 3 0 0 1 0 5.7M17.6 14.6c2 .5 3.4 2 3.8 4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-wallet" viewBox="0 0 24 24"><rect x="3.2" y="6" width="17.6" height="13" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M3.4 10.2h17.2" stroke="currentColor" stroke-width="1.6"/><circle cx="16.6" cy="14.6" r="1.3" fill="currentColor"/></symbol>
+  <symbol fill="none" id="i-chart" viewBox="0 0 24 24"><path d="M4 19.5h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="5.4" y="11" width="3.4" height="6.2" rx="1.1" stroke="currentColor" stroke-width="1.6"/><rect x="10.6" y="7" width="3.4" height="10.2" rx="1.1" stroke="currentColor" stroke-width="1.6"/><rect x="15.8" y="4.5" width="3.4" height="12.7" rx="1.1" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol fill="none" id="i-check" viewBox="0 0 24 24"><path d="m5 12.6 4.6 4.4L19 7.4" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol fill="none" id="i-alert" viewBox="0 0 24 24"><path d="M12 4.5 21 19.8H3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 10v4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17" r="1" fill="currentColor"/></symbol>
+  <symbol fill="none" id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5 19.5 6v6c0 4.3-3.1 7.4-7.5 8.7C7.6 19.4 4.5 16.3 4.5 12V6L12 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.8 12 2.2 2.2 4.2-4.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol fill="none" id="i-download" viewBox="0 0 24 24"><path d="M12 4.5v10.6M7.4 10.8 12 15.4l4.6-4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.8 18.6h14.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol fill="none" id="i-file" viewBox="0 0 24 24"><path d="M6 3.8h7.2L19 9.6v10.6a1.8 1.8 0 0 1-1.8 1.8H6a1.8 1.8 0 0 1-1.8-1.8V5.6A1.8 1.8 0 0 1 6 3.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M13 4v6h6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol fill="none" id="i-reset" viewBox="0 0 24 24"><path d="M4.8 12a7.2 7.2 0 1 0 2.2-5.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M4.4 5.2v4.2h4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- ══════════════════ 로그인 게이트 ══════════════════ -->
+<div class="auth" id="loginView">
+  <section class="auth__brand">
+    <div class="brandline">
+      <span class="brandline__mark"><svg><use href="#i-cross"/></svg></span>
+      <span class="brandline__txt"><b>해외교회</b><span>통합관리 포털</span></span>
+    </div>
+
+    <div class="auth__hero">
+      <p class="eyebrow">GLOBAL CHURCH ADMINISTRATION</p>
+      <h1>진실된 참 신앙인<br>창조하는 해외</h1>
+      <p class="lede"><span class="lede__countries">독일 · 일본 · 베트남 · 인도 · 부룬디 · 러시아 · 카메룬 · 미얀마 · 태국 · 르완다</span><span class="lede__desc">해외 교회와 해외 지역의 재적·전도·재정·사명자 현황 파악 및 관리</span></p>
+      <ul class="feats">
+        <li><span class="feats__ic"><svg><use href="#i-check"/></svg></span>전체 · 나라별 통합 대시보드 5대 지표</li>
+        <li><span class="feats__ic"><svg><use href="#i-check"/></svg></span>엑셀(.xlsx/.csv) 업로드 자동 정리</li>
+        <li><span class="feats__ic"><svg><use href="#i-check"/></svg></span>세계지도 · 해외교회별 수정 권한 분리 · 검색엔진 차단</li>
+      </ul>
+    </div>
+
+    <div class="auth__foot">
+      <div class="pillrow">
+        <span class="pill">해외 교회 5 · 해외 지역 5</span><span class="pill">세계지도</span><span class="pill">v2.6 시안</span>
+      </div>
+      <p>© 2026 해외교회 통합관리 포털 · 내부용</p>
+    </div>
+  </section>
+
+  <section class="auth__panel">
+    <div class="loginwrap">
+      <div class="loginwrap__head">
+        <span class="lockbadge"><svg><use href="#i-lock"/></svg></span>
+        <h2>관리자 로그인</h2>
+        <p>승인된 담당자만 접근할 수 있습니다.<br>권한에 따라 조회·수정 범위가 달라집니다.</p>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <label class="field">
+          <span class="field__label">이메일 / 아이디</span>
+          <span class="field__box">
+            <svg class="field__ic"><use href="#i-mail"/></svg>
+            <input id="loginId" name="loginId" type="text" inputmode="email" autocomplete="username" spellcheck="false" placeholder="name@globalchurch.org">
+          </span>
+        </label>
+        <label class="field">
+          <span class="field__label">비밀번호</span>
+          <span class="field__box">
+            <svg class="field__ic"><use href="#i-lock"/></svg>
+            <input id="loginPw" name="loginPw" type="password" autocomplete="current-password" placeholder="비밀번호를 입력하세요">
+            <button type="button" class="field__pwbtn" id="pwToggle" aria-label="비밀번호 표시" aria-pressed="false"><svg><use href="#i-eye"/></svg></button>
+          </span>
+        </label>
+
+        <div class="authrow">
+          <label class="check"><input type="checkbox" id="rememberMe"><span>이 기기 기억</span></label>
+          <button type="button" class="linkbtn" id="findPw">비밀번호 찾기</button>
+        </div>
+
+        <p class="formerr" id="loginError" role="alert" hidden></p>
+        <button class="btn btn--primary btn--block btn--lg" type="submit" id="loginSubmit">로그인</button>
+      </form>
+
+      <div class="demobox">
+        <div class="demobox__head">
+          <span class="tag tag--demo">DEMO</span>
+          <b>역할 전환 체험</b>
+        </div>
+        <p>실제 배포 시 삭제되는 데모 영역입니다. 권한 분리를 바로 확인해 보세요.</p>
+        <div class="demobox__btns">
+          <button type="button" class="demobtn" data-demo="admin">
+            <span class="demobtn__ic demobtn__ic--admin"><svg><use href="#i-shield"/></svg></span>
+            <span class="demobtn__t"><b>총괄 관리자</b><span>전체 조회 · 수정</span></span>
+          </button>
+          <button type="button" class="demobtn" data-demo="de">
+            <span class="demobtn__ic demobtn__ic--de"><svg><use href="#i-users"/></svg></span>
+            <span class="demobtn__t"><b>독일 담당자</b><span>독일만 수정</span></span>
+          </button>
+        </div>
+        <p class="demobox__hint">데모 계정 <b>admin@globalchurch.org</b> · <b>de@globalchurch.org</b> / 비밀번호 <b>demo1234</b></p>
+      </div>
+
+      <p class="loginwrap__foot"><svg><use href="#i-lock"/></svg> 모든 접속 기록이 남는 내부 전용 시스템입니다.</p>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════ 앱 ══════════════════ -->
+<div class="app" id="appView" hidden>
+  <div class="scrim" id="scrim"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brandline brandline--side">
+      <span class="brandline__mark"><svg><use href="#i-cross"/></svg></span>
+      <span class="brandline__txt"><b>해외교회</b><span>통합관리 포털</span></span>
+    </div>
+
+    <button class="navadd" id="addChurchBtn" type="button">
+      <svg><use href="#i-plus"/></svg> 해외교회 / 지역 추가
+    </button>
+
+    <nav class="nav nav--groups" id="churchNav" aria-label="해외교회·해외 지역 목록"></nav>
+
+    <div class="sidebar__note" id="permNote"></div>
+
+    <div class="sidebar__foot">
+      <div class="userchip">
+        <span class="avatar" id="userAvatar">관</span>
+        <span class="userchip__t"><b id="userName">총괄 관리자</b><span id="userRole">전체 조회 · 수정</span></span>
+      </div>
+      <button class="iconbtn iconbtn--ghostlight" id="logoutBtn" type="button" title="로그아웃" aria-label="로그아웃"><svg><use href="#i-logout"/></svg></button>
+    </div>
+    <button class="sidebar__reset" id="resetBtn" type="button"><svg><use href="#i-reset"/></svg> 데모 데이터 초기화</button>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="iconbtn topbar__menu" id="menuBtn" type="button" aria-label="메뉴 열기"><svg><use href="#i-menu"/></svg></button>
+      <div class="topbar__t">
+        <h1 id="viewTitle">전체 통합 현황</h1>
+        <p id="viewSub"></p>
+      </div>
+      <div class="topbar__actions">
+        <div class="weekpick">
+          <button class="wk-arrow" id="prevWeek" type="button" aria-label="이전 주차"><svg><use href="#i-chev-left"/></svg></button>
+          <span class="wk-sel">
+            <svg class="wk-sel__ic"><use href="#i-cal"/></svg>
+            <select id="weekSelect" aria-label="주차 선택"></select>
+            <svg class="wk-sel__chev"><use href="#i-chev-down"/></svg>
+          </span>
+          <button class="wk-arrow" id="nextWeek" type="button" aria-label="다음 주차"><svg><use href="#i-chev-right"/></svg></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page" id="page">
+      <div class="notice" id="noticeBar" hidden></div>
+
+      <!-- 나라 프로필 — 나라별 상세 화면 맨 위 (확대 지도 + 나라 정보 + 부동산 현황) -->
+      <section class="ccard" id="countryCard" hidden aria-label="나라 정보"></section>
+
+      <!-- 세계지도 — 전체 통합 현황 맨 위 (지도 → KPI → 상세 카드) -->
+      <section class="mapcard" id="mapCard" hidden aria-label="세계 선교 현황 지도">
+        <div class="mapcard__head">
+          <div class="mapcard__head-t">
+            <span class="mapcard__eyebrow">GLOBAL MISSION MAP</span>
+            <h2 class="mapcard__title">세계 선교 현황 지도</h2>
+            <p class="mapcard__sub" id="mapSub"></p>
+          </div>
+          <div class="mapcard__legend" id="mapLegend"></div>
+        </div>
+        <div class="mapcard__body">
+          <div class="mapcard__inner" id="mapInner">
+            <div class="wm__view" id="wmView"></div>
+            <div class="wm__tip" id="wmTip" hidden></div>
+          </div>
+        </div>
+        <div class="mapcard__foot">
+          <div class="wm-statuslegend" id="mapStatusLegend"></div>
+          <p class="mapcard__hint" id="mapHint"></p>
+        </div>
+        <div class="mapcard__chips" id="mapChips"></div>
+      </section>
+
+      <section class="kpis" id="kpis" aria-label="핵심 요약"></section>
+
+      <section class="grid" id="grid" aria-label="5대 핵심 현황"></section>
+
+      <!-- 페이지 맨 아래 액션 — 엑셀 업로드 · 직접 수정 -->
+      <div class="pageactions" id="pageActions">
+        <div class="pageactions__t">
+          <b>이 주차 자료 수정</b>
+          <span>엑셀 파일로 한 번에 올리거나, 카드에서 직접 고칠 수 있습니다.</span>
+        </div>
+        <div class="pageactions__btns">
+          <button class="btn btn--soft" id="uploadBtn" type="button"><svg><use href="#i-upload"/></svg><span>엑셀 업로드</span></button>
+          <button class="btn btn--soft" id="editBtn" type="button"><svg><use href="#i-pencil"/></svg><span>직접 수정</span></button>
+        </div>
+      </div>
+      <p class="pagefoot" id="pageFoot"></p>
+    </main>
+  </div>
+</div>
+
+<!-- ══════════════════ 엑셀 업로드 모달 ══════════════════ -->
+<div class="modal" id="uploadModal" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="modal__panel modal__panel--wide" role="dialog" aria-modal="true" aria-labelledby="uploadTitle">
+    <header class="modal__head">
+      <div>
+        <h2 id="uploadTitle">엑셀 업로드</h2>
+        <p>주간 보고 파일(.xlsx / .csv)을 올리면 항목을 자동으로 정리합니다.</p>
+      </div>
+      <button class="iconbtn" type="button" data-close aria-label="닫기"><svg><use href="#i-close"/></svg></button>
+    </header>
+    <div class="modal__body" id="uploadBody"></div>
+  </div>
+</div>
+
+<!-- ══════════════════ 나라 확대 지도 모달 (클릭·터치로 크게 보기) ══════════════════ -->
+<div class="modal modal--map" id="mapModal" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="modal__panel modal__panel--map" role="dialog" aria-modal="true" aria-labelledby="mapModalTitle">
+    <header class="modal__head">
+      <div>
+        <h2 id="mapModalTitle">확대 지도</h2>
+        <p id="mapModalSub"></p>
+      </div>
+      <button class="iconbtn" type="button" data-close data-autofocus aria-label="닫기"><svg><use href="#i-close"/></svg></button>
+    </header>
+    <div class="modal__body modal__body--map" id="mapModalBody"></div>
+  </div>
+</div>
+
+<!-- ══════════════════ 해외교회 / 지역 추가 모달 ══════════════════ -->
+<div class="modal" id="addModal" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="addTitle">
+    <header class="modal__head">
+      <div>
+        <h2 id="addTitle">해외교회 / 지역 추가</h2>
+        <p>새 탭이 생기고 세계지도에 위치가 표시됩니다. 주차별 현황도 바로 입력할 수 있습니다.</p>
+      </div>
+      <button class="iconbtn" type="button" data-close aria-label="닫기"><svg><use href="#i-close"/></svg></button>
+    </header>
+    <form class="modal__body" id="addForm">
+      <div class="field">
+        <span class="field__label">구분</span>
+        <div class="kindseg" id="addKind" role="radiogroup" aria-label="구분">
+          <label class="kindseg__opt">
+            <input type="radio" name="addKind" value="church" checked>
+            <span><b>해외 교회</b><i>성도가 모이는 교회</i></span>
+          </label>
+          <label class="kindseg__opt">
+            <input type="radio" name="addKind" value="region">
+            <span><b>해외 지역</b><i>선교 지역</i></span>
+          </label>
+        </div>
+      </div>
+      <label class="field">
+        <span class="field__label">이름</span>
+        <span class="field__box field__box--plain"><input id="addName" type="text" placeholder="예: 필리핀 마닐라" maxlength="24" required></span>
+      </label>
+      <label class="field">
+        <span class="field__label">지도 위치</span>
+        <span class="field__box field__box--select">
+          <select id="addPlace"></select>
+          <svg class="wk-sel__chev"><use href="#i-chev-down"/></svg>
+        </span>
+        <span class="field__help" id="addPlaceHint">선택한 국가·도시 위치에 세계지도 마커가 표시됩니다.</span>
+      </label>
+      <label class="field">
+        <span class="field__label">지역 구분</span>
+        <span class="field__box field__box--select">
+          <select id="addRegion">
+            <option value="아시아">아시아</option>
+            <option value="유럽">유럽</option>
+            <option value="아프리카">아프리카</option>
+            <option value="중남미">중남미</option>
+            <option value="중동">중동</option>
+            <option value="북미">북미</option>
+            <option value="오세아니아">오세아니아</option>
+          </select>
+          <svg class="wk-sel__chev"><use href="#i-chev-down"/></svg>
+        </span>
+      </label>
+      <p class="formhint">추가하면 세계지도에 바로 표시됩니다. 첫 주차 데이터는 해당 탭의 <b>엑셀 업로드</b> 또는 <b>직접 수정</b>으로 넣어 주세요.</p>
+      <div class="modal__foot">
+        <button class="btn btn--ghost" type="button" data-close>취소</button>
+        <button class="btn btn--primary" type="submit">추가하기</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toastroot" id="toastRoot" aria-live="polite"></div>
+
+<script src="js/seed.js"></script>
+<script src="js/store.js"></script>
+<script src="js/worldmap-data.js"></script>
+<script src="js/worldmap.js"></script>
+<script src="js/country-maps.js"></script>
+<script src="js/country-info.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/parse.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+<script src="vendor/xlsx.full.min.js" defer></script>
+</body>
+</html>
